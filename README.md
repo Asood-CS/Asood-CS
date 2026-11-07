@@ -2,11 +2,16 @@
 
 I am Aditya Sood, a freshman at New York University studying Computer Science and Mathematics. I've been coding since I was 11, and am primarily interested in how computation intersects with math and physics.
 
+- 🔭 I’m currently working on ...
+1. Visualizing transactions on the Ethereum chain and tracing them back to fraudulent addresses
+2. Implementing a blockchain from scratch in C/C++
+3. Detecting the frequency of real English words from randomly generated strings
+
 - 🌱 I’m currently interested in ...
-1. The mathematics behind **Hopfield networks** and **transformer attention**
-2. Linear algebra techniques like **Principal Component Analysis**
-3. Code-driven **physics** simulations and computational modelings of real systems
-4. Complexity theory including the **P vs NP** problem
+1. Fundamental data structures behind cryptocurrencies, like **blockchains** and **Merkle trees**
+2. Cryptographic **hashing** as an effective security mechanism
+3. The mathematics behind **transformer attention**
+4. Linear algebra techniques like **Principal Component Analysis**
 
 💡 Outside of academics, I enjoy guitar, cricket, and reading
 
